@@ -1,0 +1,80 @@
+<html>
+<head>
+<meta http-equiv="refresh" content="8" />
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body bgcolor="WHITE">
+<font color="BLUE">
+<center><h1>SMART CLOUD BASED BLIND MONITORING </h1></center>
+</font>
+
+<!-- Changed KRCT to KRCE -->
+<font color="">
+<center><h2>KRCE</h2></center>
+</font>
+
+<font size=6>
+<script>
+ var currentTime = new Date();
+ var hours = currentTime.getHours();
+ var minutes = currentTime.getMinutes();
+ var seconds = currentTime.getSeconds();
+ document.write( hours + ":" + minutes + ":" + seconds);
+</script>
+</font>
+
+|&nbsp&nbsp&nbsp&nbsp&nbsp<br>
+<center>
+<img src="33.jpeg" height=200 width=920>
+</center>
+
+<form action=# method="POST">
+<center>
+<table cellspacing=50>
+<tr>
+ <td rowspan=5>
+ </td>
+ <td align=center> 
+   <table border=1 cellpadding=10>
+     <h2>Sensor Details</h2>
+     <script>
+       var currentTime = new Date();
+       var hours = currentTime.getHours();
+       var minutes = currentTime.getMinutes();
+       var seconds = currentTime.getSeconds();
+       document.write( hours + ":" + minutes + ":" + seconds);
+     </script>
+     <tr>
+       <th><font size=6>OBJECT</font></th>
+       <th><font size=6>LOCATION</font></th>
+       <th><font size=6>LOC</font></th>
+     </tr>
+     <tr><td align=center><font size=6>16</font></td><td></td><td></td></tr>
+     <tr><td align=center><font size=6>16</font></td><td></td><td></td></tr>
+     <tr><td align=center><font size=6>16</font></td><td></td><td></td></tr>
+     <tr><td align=center><font size=6>16</font></td><td></td><td></td></tr>
+     <tr><td align=center><font size=6>16</font></td><td></td><td></td></tr>
+     <tr><td align=center><font size=6>16</font></td><td></td><td></td></tr>
+     <tr><td align=center><font size=6>3</font></td><td></td><td></td></tr>
+   </table>
+ </td>
+</tr>
+</table>
+</center>
+</form>
+
+<!-- ✅ Added Voice Control -->
+<center>
+<button onclick="speakData()">🔊 Speak Sensor Data</button>
+</center>
+
+<script>
+function speakData() {
+  let text = "Welcome to Smart Cloud Based Blind Monitoring, KRCE. Current sensor values are: Object 16, Object 16, Object 16, Object 16, Object 16, Object 16, Object 3.";
+  let speech = new SpeechSynthesisUtterance(text);
+  window.speechSynthesis.speak(speech);
+}
+</script>
+
+</body>
+</html>
